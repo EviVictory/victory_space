@@ -1,0 +1,116 @@
+ :root{
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --muted:#65707a;
+  --accent:#0b63d9;
+  --radius:12px;
+  --container:1100px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #0f1720;
+  line-height:1.5;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.container{
+  max-width:var(--container);
+  margin:0 auto;
+  padding:28px;
+}
+
+/* Header */
+.site-header{
+  background:linear-gradient(90deg, #ffffff 0%, #f2f6ff 100%);
+  border-bottom:1px solid rgba(15,23,32,0.04);
+  padding:20px 0;
+}
+.name{
+  margin:0;
+  font-size:20px;
+  font-weight:700;
+  letter-spacing:0.2px;
+}
+.tagline{
+  margin:4px 0 0;
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* Hero */
+.hero{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:28px;
+  margin-top:22px;
+  box-shadow: 0 6px 18px rgba(11,99,217,0.06);
+}
+.hero-title{margin:0 0 8px;font-size:18px}
+.hero-desc{margin:0 0 16px;color:var(--muted)}
+
+/* Buttons */
+.btn{
+  display:inline-block;
+  padding:10px 14px;
+  border-radius:8px;
+  border:0;
+  background:var(--accent);
+  color:white;
+  cursor:pointer;
+  font-weight:600;
+  font-size:14px;
+  text-decoration:none;
+}
+.btn:active{transform:translateY(1px)}
+.btn-outline{
+  background:transparent;
+  color:var(--accent);
+  border:1px solid rgba(11,99,217,0.12);
+  margin-left:8px;
+}
+
+/* Tools */
+.tools{
+  margin-top:22px;
+}
+.tool-groups{
+  display:grid;
+  gap:16px;
+  grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+  margin-top:12px;
+}
+.tools h3{margin:0;font-size:16px}
+.tools h4{margin:0 0 8px;font-size:14px}
+.tools ul{margin:0;padding-left:18px;color:var(--muted)}
+
+.contact{
+  margin-top:22px;
+  background:var(--card);
+  padding:18px;
+  border-radius:var(--radius);
+  border:1px solid rgba(15,23,32,0.03);
+}
+.email{
+  font-weight:700;
+  margin:8px 0;
+  letter-spacing:0.2px;
+}
+.note{color:var(--muted);font-size:13px}
+
+/* Footer */
+.site-footer{margin:22px 0 60px;color:var(--muted);font-size:13px;text-align:center}
+
+/* Responsive */
+@media (max-width:640px){
+  .container{padding:18px}
+  .hero{padding:18px}
+  .btn{width:100%; text-align:center}
+  .btn-outline{margin-left:0;margin-top:8px}
+  .actions{display:flex;flex-direction:column}
+}
